@@ -1,5 +1,6 @@
 package com.ecommerce.service.producer;
 
+import com.ecommerce.service.event.OrderCreatedEvent;
 import com.ecommerce.service.event.PaymentEventFailed;
 import com.ecommerce.service.event.PaymentSuccessEvent;
 import lombok.RequiredArgsConstructor;

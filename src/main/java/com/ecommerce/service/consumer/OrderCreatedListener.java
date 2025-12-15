@@ -11,9 +11,9 @@ import org.springframework.stereotype.Service;
 public class OrderCreatedListener {
     private final PaymentService paymentService;
 
-    @KafkaListener(topics = "order-created", groupId = "payment-service")
+    @KafkaListener(topics = "order-created", groupId = "ecommerce-payment-service")
     public void listen(OrderCreatedEvent event){
-        System.out.println("OrderCreatedListener received " + event);
+        System.out.println("OrderCreatedListener received "+event);
         paymentService.processPayment(event);
     }
 }
